@@ -33,7 +33,7 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 <!-- PUBLICATIONS_START -->
 ## Journal Articles
 
-- **Zach J. Patterson**, Henry C. Astley, Carmel Majidi, "Soft robotic brittle star shows the influence of mass distribution on underwater walking." *Bioinspiration \& Biomimetics*, March 2025. [DOI](https://doi.org/10.1088/1748-3190/adbecb)
+- **Zach J. Patterson**, Henry C. Astley, Carmel Majidi, "Soft robotic brittle star shows the influence of mass distribution on underwater walking." *Bioinspiration & Biomimetics*, March 2025. [DOI](https://doi.org/10.1088/1748-3190/adbecb)
 - Akua K. Dickson, Juan C. P. Garcia, Meredith L. Anderson, Ran Jing, Sarah Alizadeh-Shabdiz, Audrey X. Wang, Charles DeLorey, **Zach J. Patterson**, Andrew P. Sabelhaus, "Safe Autonomous Environmental Contact for Soft Robots Using Control Barrier Functions." *IEEE Robotics and Automation Letters*, 2025. [DOI](https://doi.org/10.1109/lra.2025.3609669)
 - Andrew P. Sabelhaus, **Zach J. Patterson**, Anthony T. Wertz, Carmel Majidi, "Safe Supervisory Control of Soft Robot Actuators." *Soft Robotics*, August 2024. [DOI](https://doi.org/10.1089/soro.2022.0131)
 - **Zach J. Patterson**, Dinesh K. Patel, Sarah Bergbreiter, Lining Yao, Carmel Majidi, "A Method for 3D Printing and Rapid Prototyping of Fieldable Untethered Soft Robots." *Soft Robotics*, April 2023. [DOI](https://doi.org/10.1089/soro.2022.0003)
@@ -54,13 +54,14 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 
 ## Book Chapters
 
-- Weicheng Huang, **Zachary Patterson**, Carmel Majidi, M. K. Jawed, "Modeling Soft Swimming Robots using Discrete Elastic Rod Method." *Bioinspired Sensing, Actuation, and Control in Underwater Soft Robotic Systems*, November 2020. [DOI](https://doi.org/10.1007/978-3-030-50476-2\_13)
+- Weicheng Huang, **Zachary Patterson**, Carmel Majidi, M. K. Jawed, "Modeling Soft Swimming Robots using Discrete Elastic Rod Method." *Bioinspired Sensing, Actuation, and Control in Underwater Soft Robotic Systems*, November 2020. [DOI](https://doi.org/10.1007/978-3-030-50476-2_13)
 
 ## Preprints
 
 - Maximilian Stölzle, T. K. Rusch, **Zach J. Patterson**, Rodrigo Pérez-Dattari, Francesco Stella, Josie Hughes, Cosimo Della Santina, Daniela Rus, "Learning to Move in Rhythm: Task-Conditioned Motion Policies with Orbital Stability Guarantees." *arXiv preprint arXiv:ARXIV.2507.10602*, 2025. [DOI](https://doi.org/10.48550/ARXIV.2507.10602)
 - **Zach J. Patterson**, Emily Sologuren, Cosimo Della Santina, Daniela Rus, "Design and Control of Modular Soft-Rigid Hybrid Manipulators with Self-Contact." *arXiv preprint arXiv:ARXIV.2408.09275*, 2024. [DOI](https://doi.org/10.48550/ARXIV.2408.09275)
-- Makram Chahine, T. K. Rusch, **Zach J. Patterson**, Daniela Rus, "Improving Efficiency of Sampling-based Motion Planning via Message-Passing Monte Carlo." *arXiv preprint arXiv:2410.03909v2*, 2024
+- Makram Chahine, T. Konstantin Rusch, **Zach J. Patterson**, Daniela Rus, "Improving Efficiency of Sampling-based Motion Planning via
+  Message-Passing Monte Carlo." *arXiv preprint arXiv:2410.03909v2*, 2024
 <!-- PUBLICATIONS_END -->
 
 ## Invited Talks + Presentations
@@ -116,4 +117,4 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 ---
 *For the most up to date publication list, see Google Scholar [https://scholar.google.com/citations?user=wDqCShMAAAAJ&hl=en&oi=ao](https://scholar.google.com/citations?user=wDqCShMAAAAJ&hl=en&oi=ao)*
 
-*CV last updated: September 17, 2025*
+*CV last updated: September 18, 2025*

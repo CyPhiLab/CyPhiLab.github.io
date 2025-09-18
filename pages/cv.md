@@ -1,3 +1,10 @@
+---
+layout: page
+title: "CV"
+robots: noindex
+permalink: /cv/
+---
+
 # Zach J. Patterson
 
 11000 Cedar Ave, Cleveland, OH 44106  

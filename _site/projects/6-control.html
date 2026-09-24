@@ -23,12 +23,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Marine Robots">
-  <meta property="og:description" content="What it says on the tin - we build sea turtles and other animals for marine exploration.">
-  <meta property="og:image" content="turtle_oracle.gif">
+  <meta property="og:title" content="Control and Physical Intelligence">
+  <meta property="og:description" content="We are thinking about how to control interacts with physical intelligence to produce task-driven capability.">
+  <meta property="og:image" content="flipper.gif">
   
-  <title>Marine Robots</title>
-  <meta name="description" content="What it says on the tin - we build sea turtles and other animals for marine exploration.">
+  <title>Control and Physical Intelligence</title>
+  <meta name="description" content="We are thinking about how to control interacts with physical intelligence to produce task-driven capability.">
 
   <link rel="shortcut icon" type="image/x-icon" href="/assets/favicon.ico">
 
@@ -46,6 +46,9 @@
 
   <!-- Custom CSS -->
   <link rel="stylesheet" href="/assets/css/style.css">
+
+  <!-- MathJax (opt-in with `math: true` in front matter; write math as $$...$$) -->
+  
 
 </head>
 
@@ -82,22 +85,37 @@
   </nav>
   
     <div class="col-lg-10 mx-auto mt-5 markdown-body">
-  <h1 id="bioinspired-marine-robots">Bioinspired Marine Robots</h1>
+  <h1 id="control-of-robots-in-uncertain-environments">Control of Robots in Uncertain Environments</h1>
 
-<p>I have an ongoing project to design, build, and deploy aquatic biomimetic robots. The most exciting one we have done is a sea turtle, which has biomimetic soft deformable flippers containing embedded articulated “skeletons.” The goal for the project is to produce a minimally invasive amphibious system for marine environment exploration. We are also using it to explore problems in control and reinforcement learning. We hope the platforms we develop provide an accessible way for experts in control and perception to get involved in the exciting bioinspired marine robotics space. We recently took the robot to St. John, USVI, for the first field deployment of our robot.</p>
+<p>How should robots imbued with complex dynamics be controlled in order to maximize task performance and robustness while also preserving beneficial aspects of their dynamics? This question motivates out current focus within control, and our lab explores it through a variety of different approaches. While traditional approaches (e.g. impedance control) get us pretty far, we are exploring optimization-based control which can encode the unique physical attributes of our new classes of integrated multimaterial robots, allowing us to solve more complex control problems and directly encode notions of safety.</p>
 
-<p><img src="turtle_up_down.gif" alt="preview" /></p>
+<p>A motivator for our current work is the apparent contradiction between precision of traditional feedback control and the closed loop compliance of a robotic system. Essentially, as we turn up our proportional control knob to decrease the control error, we reduce the compliance of the system, as seen in the following simple demo.
+<img src="highk.gif" alt="preview" />
+Had I not removed my finger, the robot would have either crushed my finger or the motors would have burnt out. This means that our cuddly, “safe” soft robot is not so safe when operated with pure feedback control. Thus, for this work we are seeking alternatives.</p>
 
-<p>We presented a preliminary version of this work at IROS in 2023 (shown in the below gif), but the majority of the work is so far unpublished.</p>
+<h2 id="control-barrier-functions-for-soft-robots">Control Barrier Functions for Soft Robots</h2>
+<p><img src="cbf_gif_new.gif" alt="preview" /></p>
 
-<p><img src="old_turtle.gif" alt="preview" /></p>
+<h2 id="sensorless-fofce-control">Sensorless Fofce Control</h2>
+<p><img src="flipper.gif" alt="preview" /></p>
 
-<p>As this is ongoing work, we will be uploading more content shortly.</p>
+<h2 id="impedance-control">Impedance Control</h2>
+<p><img src="impedance_new.gif" alt="preview" /></p>
+
+<h2 id="safe-control-with-actuator-saturation">Safe Control with Actuator Saturation</h2>
+<p><img src="sma.gif" alt="preview" /></p>
 
 <h2 id="publications">Publications</h2>
+
 <ul>
-  <li>J. M. Bern, Z. J. Patterson, L. Z. Yañez, K. K. Misquitta, and D. Rus, “A Fabrication and Simulation Recipe for Untethering Soft-Rigid Robots with Cable-Driven Stiffness Modulation,” IROS, Oct. 2023. <a href="iros23.pdf">Link</a></li>
+  <li>Pham, H., &amp; Patterson, Z. J. (2026). Control Lyapunov Functions for Underactuated Soft Robots. arXiv preprint arXiv:2603.05638. <a href="https://arxiv.org/abs/2603.05638">Link</a></li>
+  <li>Z. J. Patterson, W. Xiao, E. Sologuren, and D. Rus, “Safe Control for Soft-Rigid Robots with Self-Contact Using Control Barrier Functions,” Robosoft, Apr. 2024. <a href="https://arxiv.org/abs/2311.03189">Link</a></li>
+  <li>Z. J. Patterson, C. D. Santina, and D. Rus, “Modeling and Control of Intrinsically Elasticity Coupled Soft-Rigid Robots,” ICRA, May 2024. <a href="https://arxiv.org/abs/2311.05362">Link</a></li>
+  <li>Z. J. Patterson, E. Sologuren, C. Della Santina, and D. Rus, “Design and Control of Modular Soft-Rigid Hybrid Manipulators with Self-Contact,” Aug. 17, 2024, arXiv: arXiv:2408.09275. <a href="https://arxiv.org/abs/2408.09275">Link</a></li>
+  <li>Z. J. Patterson, A. P. Sabelhaus, and C. Majidi, “Robust Control of a Multi-Axis Shape Memory Alloy-Driven Soft Manipulator,” IEEE Robotics and Automation Letters, Apr. 2022. <a href="https://arxiv.org/abs/2110.10022">Link</a></li>
+  <li>A. P. Sabelhaus, Z. J. Patterson, A. T. Wertz, and C. Majidi, “Safe Supervisory Control of Soft Robot Actuators,” Soft Robotics, Aug. 2024. <a href="https://www.liebertpub.com/doi/full/10.1089/soro.2022.0131">Link</a></li>
 </ul>
+
 
 </div>
   </main>

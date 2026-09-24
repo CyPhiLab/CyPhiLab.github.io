@@ -23,12 +23,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Integrated multi-material robots">
-  <meta property="og:description" content="Inspired by nature, are creating robots that leverage varying structural properties and materials.">
+  <meta property="og:title" content="Interaction Safe Robots">
+  <meta property="og:description" content="You have no problem bumping the world with your elbow. Neither should robots.">
   <meta property="og:image" content="impedance_new.gif">
   
-  <title>Integrated multi-material robots</title>
-  <meta name="description" content="Inspired by nature, are creating robots that leverage varying structural properties and materials.">
+  <title>Interaction Safe Robots</title>
+  <meta name="description" content="You have no problem bumping the world with your elbow. Neither should robots.">
 
   <link rel="shortcut icon" type="image/x-icon" href="/assets/favicon.ico">
 
@@ -46,6 +46,9 @@
 
   <!-- Custom CSS -->
   <link rel="stylesheet" href="/assets/css/style.css">
+
+  <!-- MathJax (opt-in with `math: true` in front matter; write math as $$...$$) -->
+  
 
 </head>
 
@@ -84,9 +87,22 @@
     <div class="col-lg-10 mx-auto mt-5 markdown-body">
   <h1 id="integrated-multi-material-robots">Integrated multi-material robots</h1>
 
-<p>My current overarching research thrust is to develop robot systems that can leverage complex material and sensing architectures to improve task performance. The end goal is to create robots that, like humans, are not afraid of bumping into the world in unexpected ways. Ongoing work centers around the design and development of manufacturing approaches to tightly integrate sensing with traditional engineering materials and materials to more closely mimic soft tissue. Most robots shown on this website exhibit this paradigm in some fashion.</p>
+<p>We are developing robot systems that can leverage complex material and sensing architectures to improve task performance. The end goal is to create robots that, like humans, are not afraid of bumping into the world in unexpected ways. Ongoing work centers around the design and development of manufacturing approaches to tightly integrate sensing with traditional engineering materials and materials to more closely mimic soft tissue. Most robots shown on this website exhibit this paradigm in some fashion.</p>
 
-<p><img src="hitting_2.gif" alt="preview" /></p>
+<h1 id="custom-whole-body-skins">Custom Whole Body Skins</h1>
+
+<p>Perhaps the most promising way that we can have an impact (pun intended) in this area is to develop viable whole body skins for standard commercial robot systems. The idea is to mitigate contact passively (through soft material deformation instead of rigid collision) and actively (by sensorizing the skins). This would be truly revolutionary from a robot motion planning perspective. If you don’t believe me, just check out Russ Tedrake’s fantastic online <a href="https://manipulation.mit.edu/">textbook</a> from his course on robot manipulation and note just how essential collision avoidance is for Chapter 6. Robots should be allowed to bump into the world, just as humans do.</p>
+
+<p>As far as I can tell, this concept has been around for about as long as robots have. So why don’t we have the skins? My answer is rather unique: prior attempts (of which there are countless) are fundamentally limited by the <em>manufacturability</em> of the skin. Using typical fabrication approaches, prior whole body sensory skins that have been developed are far too labor intensive to allow for wide replication let alone mass production. Therefore, we are developing skins allow for rapid manufacturing in the lab (and eventually in the factory). This not only has great benefits for robotic functionality, but it also does wonders for the mental health of graduate students working on it. This avenue imposes an entirely new set of constraints and design choices, but we are confident that this will unlock the potential for a new generation of <em>physically</em> safe robots. We’re dealing with the hardware and low level control first, because that is the bottleneck, but eventually we will also move towards generating motion plans that <em>embrace</em> contact as a probable outcome rather than avoiding it like the plague.</p>
+
+<div class="figure-row" style="max-width: 260px">
+  <figure>
+    <video src="skin_demo.mp4" autoplay="" muted="" loop="" playsinline=""></video>
+    <figcaption>CBF-based safety limits deployed on custom skins.</figcaption>
+  </figure>
+</div>
+
+<!-- ![preview](hitting_2.gif) -->
 
 <h2 id="publications">Publications</h2>
 <ul>

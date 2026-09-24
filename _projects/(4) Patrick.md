@@ -1,11 +1,24 @@
 ---
-name: Patrick the Brittle Star Robot
+name: "Tentacles: what is the point?"
 # tools: [Node JS, JavaScript, HTML, CSS]
 image: floating_goal.gif
-description: Prior work on biomimetic soft robots designed to mimic important features of the brittle star, a suprisingly mobile echinoderm.
-category: bio
+description: Octopuses, elephant trunks, giraffe tongues, and ... brittle stars? We are developing techniques to harness the power of bending.
+category: srh
 # external_url: https://github.com/YoussefRaafatNasry
 ---
+
+# We Like Tentacles
+
+Why are soft roboticists obsessed with producing robots that look like tentacles? I guess we would need a psychologist to answer that question. However, we at CyPhiLab are as guilty as anyone in seeing the innate promise in this concept. Tentacle-like robots have immense potential in medical research, disaster response, and just plain old pick-and-place. But we as a field have spent 15 years chasing this hunch. So what is the point and when will we get to it? 
+
+To me, one of the major reasons that tentacle-like robots have not entered the mainstream is that we treat them like standard Cobots (such as the Franka FR3). What I mean is that we tend to treat the arm of the manipulator as a vehicle to get the end effector to where it needs to go. Then, when the end effector gets there, we grasp the object and move to the next waypoint. However, Cobots are already widely used in industry for solving this class of problems, and the applications where a soft robot would have a more favorable performance profile are quite limited. Instead, we are working on whole-body manipulation and control for soft continuum robots. These days, we are developing advanced control for systems such as the wonderful [Spirob](https://www.sciencedirect.com/science/article/pii/S2666998624006033):
+
+<div class="figure-row" style="max-width: 420px">
+  <figure>
+    <video src="spirob_grasp.mp4" autoplay muted loop playsinline></video>
+    <figcaption>RL-Trained Grasping Policy.</figcaption>
+  </figure>
+</div>
 
 # Brittle Star Research
 
@@ -18,7 +31,7 @@ In early 2020, we developed what was at the time (and maybe still is) perhaps th
 We used the robot to make fundamental contributions in soft robot control and manufacturing, along with making contributions to the physics of underwater walking (this work is still in preparation but a preliminary form can be found in Zach Patterson's thesis).
 
 ## Publications
-
+- Pham, H., & Patterson, Z. J. (2026). Control Lyapunov Functions for Underactuated Soft Robots. arXiv preprint arXiv:2603.05638. [Link](https://arxiv.org/abs/2603.05638)
 - Z. J. Patterson, A. P. Sabelhaus, K. Chin, T. Hellebrekers, and C. Majidi, “An Untethered Brittle Star-Inspired Soft Robot for Closed-Loop Underwater Locomotion,” IROS, Oct. 2020. [Link](https://arxiv.org/abs/2003.13529)
 - Z. J. Patterson, A. P. Sabelhaus, and C. Majidi, “Robust Control of a Multi-Axis Shape Memory Alloy-Driven Soft Manipulator,” IEEE Robotics and Automation Letters, Apr. 2022. [Link](https://arxiv.org/abs/2110.10022)` `  
 - Z. J. Patterson, D. K. Patel, S. Bergbreiter, L. Yao, and C. Majidi, “A Method for 3D Printing and Rapid Prototyping of Fieldable Untethered Soft Robots,” Soft Robotics, Apr. 2023. [Link](https://par.nsf.gov/servlets/purl/10348585)` `  

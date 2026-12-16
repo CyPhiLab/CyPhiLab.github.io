@@ -38,6 +38,10 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 <!-- This section will be automatically updated with your publications -->
 <!-- PUBLICATIONS_END -->
 
+## In Preparation
+
+**1.** Ozan Oğuztüzün, **Zach J. Patterson**, "Design, manufacturing, estimation, and control for large scale tactile skins."
+
 ## Invited Talks + Presentations
 
 - Sea Turtle Robot Demo, *Amazon MARS presented by Jeff Bezos*, March 2026

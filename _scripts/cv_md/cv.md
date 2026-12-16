@@ -101,6 +101,10 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 **1.** **Zach J. Patterson**, Emily Sologuren, Cosimo Della Santina, Daniela Rus, "Design and Control of Modular Soft-Rigid Hybrid Manipulators with Self-Contact." *arXiv preprint arXiv:ARXIV.2408.09275*, August 2024. [DOI](https://doi.org/10.48550/ARXIV.2408.09275)
 <!-- PUBLICATIONS_END -->
 
+## In Preparation
+
+**1.** Ozan Oğuztüzün, **Zach J. Patterson**, "Design, manufacturing, estimation, and control for large scale tactile skins."
+
 ## Invited Talks + Presentations
 
 - Sea Turtle Robot Demo, *Amazon MARS presented by Jeff Bezos*, March 2026

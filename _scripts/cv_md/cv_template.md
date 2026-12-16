@@ -23,9 +23,24 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 
 **B.S. Mechanical Engineering** - University of Pittsburgh (December 2017)
 
+## Grants and Funding
+
+**1.** "Air to Water to Benthic Surface," Office of Naval Research (ONR), Co-PI, $400K share, 2026 - 2028
+
+## Students Advised
+
+**PhD Students**
+- Huy Pham (Fall 2025 - Present)
+- Ozan Oğuztüzün (Fall 2025 - Present)
+- Shivam Kumar (Fall 2026 - Present)
+
 <!-- PUBLICATIONS_START -->
 <!-- This section will be automatically updated with your publications -->
 <!-- PUBLICATIONS_END -->
+
+## In Preparation
+
+**1.** Ozan Oğuztüzün, **Zach J. Patterson**, "Design, manufacturing, estimation, and control for large scale tactile skins."
 
 ## Invited Talks + Presentations
 
@@ -48,6 +63,7 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 ## Reviewer and Associate Editor for Journals and Conferences
 
 - Associate editor for IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- Associate editor for IEEE Robotics and Automation Letters (RA-L), 2026 - Present
 - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
 - IEEE International Conference on Robotics and Automation (ICRA)
 - Conference on Robot Learning (CoRL)
@@ -73,6 +89,12 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 **Spring 2025, 26 | EMAE 485, Nonlinear Dynamics and Control**
 - Graduate level course in control theory blending the classical and the modern with a focus on robotics. See the course website: [https://nonlinear-control-emae-485.github.io/](https://nonlinear-control-emae-485.github.io/)
 
+
+## Service
+
+- Workshop co-organizer, "The Role for Control in Soft Robot Autonomy," IEEE International Conference on Soft Robotics (RoboSoft), April 2026
+- Member, Benchmarks and Competition Sub-Committee, NSF Mechano-Computation for Expanding Scientific Horizons (MESH) Network, 2026 - Present
+- Member, EMAE Graduate Studies Committee, Case Western Reserve University, 2025 - Present
 
 ## Media
 

@@ -30,6 +30,17 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 
 **B.S. Mechanical Engineering** - University of Pittsburgh (December 2017)
 
+## Grants and Funding
+
+**1.** "Air to Water to Benthic Surface," Office of Naval Research (ONR), Co-PI, $400K share, 2026 - 2028
+
+## Students Advised
+
+**PhD Students**
+- Huy Pham (Fall 2025 - Present)
+- Ozan Oğuztüzün (Fall 2025 - Present)
+- Shivam Kumar (Fall 2026 - Present)
+
 <!-- PUBLICATIONS_START -->
 ## Journal Articles
 
@@ -111,6 +122,7 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 ## Reviewer and Associate Editor for Journals and Conferences
 
 - Associate editor for IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- Associate editor for IEEE Robotics and Automation Letters (RA-L), 2026 - Present
 - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
 - IEEE International Conference on Robotics and Automation (ICRA)
 - Conference on Robot Learning (CoRL)
@@ -137,6 +149,12 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 - Graduate level course in control theory blending the classical and the modern with a focus on robotics. See the course website: [https://nonlinear-control-emae-485.github.io/](https://nonlinear-control-emae-485.github.io/)
 
 
+## Service
+
+- Workshop co-organizer, "The Role for Control in Soft Robot Autonomy," IEEE International Conference on Soft Robotics (RoboSoft), April 2026
+- Member, Benchmarks and Competition Sub-Committee, NSF Mechano-Computation for Expanding Scientific Horizons (MESH) Network, 2026 - Present
+- Member, EMAE Graduate Studies Committee, Case Western Reserve University, 2025 - Present
+
 ## Media
 
 - **Wall Street Journal** - '[Forget Humanoids. At MIT, Worms and Turtles Are Inspiring a New Generation of Robots](https://www.wsj.com/articles/forget-humanoids-at-mit-worms-and-turtles-are-inspiring-a-new-generation-of-robots-3abf7d5f?st=6wJcnU&reflink=article_email_share)' - 2025
@@ -151,4 +169,4 @@ Email: [zpatt@case.edu](mailto:zpatt@case.edu)
 ---
 *For the most up to date publication list, see Google Scholar [https://scholar.google.com/citations?user=wDqCShMAAAAJ&hl=en&oi=ao](https://scholar.google.com/citations?user=wDqCShMAAAAJ&hl=en&oi=ao)*
 
-*CV last updated: December 14, 2026*
+*CV last updated: December 16, 2026*
